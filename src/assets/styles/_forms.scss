@@ -1,0 +1,68 @@
+@use "variables" as *;
+.form-input, .form-select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid $color-input-border;
+  border-radius: $radius-main;
+  background-color: $color-input-bg;
+  font-family: $font-main;
+  font-size: 14px;
+  outline: none;
+  transition: border-color $transition-base;
+  &--error{
+    border-color: $color-error;
+  }
+  &::placeholder {
+     color: $color-header-gray-dark;
+  }
+  &:focus {
+    border-color: $color-header-gray-dark;
+  }
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border: none;
+  border-radius: $radius-main;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color $transition-base;
+
+  &--primary {
+    background-color: $color-success;
+    color: $color-white;
+
+    &:hover {
+      background-color: $color-success-dark;
+    }
+  }
+
+  &--disabled {
+    background-color: $color-bg-gray-dark;
+    color: $color-white;
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 24px;
+  cursor: pointer;
+  line-height: 1;
+  color: $color-star-default;
+  transition: color $transition-base, transform $transition-base;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+
+  &--active {
+    color: $color-star-active;
+  }
+}

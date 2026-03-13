@@ -1,0 +1,19 @@
+@use "variables" as *;
+@use "reset" as *;
+@use "forms" as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: $font-main;
+  color: $color-black;
+  background-color: $color-white;
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
